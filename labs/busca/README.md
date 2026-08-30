@@ -36,14 +36,6 @@
 ## Draft
 
 <!-- links .cache/drafts -->
-- cpp
-  - [shell.cpp](.cache/drafts/cpp/shell.cpp)
-- go
-  - [shell.go](.cache/drafts/go/shell.go)
-- java
-  - [Shell.java](.cache/drafts/java/Shell.java)
-- ts
-  - [shell.ts](.cache/drafts/ts/shell.ts)
 <!-- links -->
 
 ## Shell
@@ -52,10 +44,10 @@
 #TEST_CASE in
 $in [1,2,3,4] 4
 true
+$in [1,2,3,5] 7
+false
 $in [1,2,3,5] 1
 true
-$in [1,2,5,9] 7
-false
 $end
 ```
 

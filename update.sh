@@ -5,12 +5,7 @@ find . -type d -name "__pycache__" -exec rm -rf {} +
 # abort if we get any error
 set -e 
 echo "Verificando indexer"
-tko build indexer README.md base
+tko build index README.md labs
 echo "Atualizando Readmes"
-find base -type f -name "README.md" -exec sh -c '
-  cd "$(dirname "{}")" &&
-  tko build drafts &&
-  tko build mdpp &&
-  [ -f local.sh ] && sh local.sh
-' \;
+tko build all labs/* -m
 echo "Fim"

@@ -35,14 +35,6 @@
 ## Draft
 
 <!-- links .cache/drafts -->
-- cpp
-  - [shell.cpp](.cache/drafts/cpp/shell.cpp)
-- go
-  - [shell.go](.cache/drafts/go/shell.go)
-- java
-  - [Shell.java](.cache/drafts/java/Shell.java)
-- ts
-  - [shell.ts](.cache/drafts/ts/shell.ts)
 <!-- links -->
 
 ## Shell
