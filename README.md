@@ -1,5 +1,6 @@
 # Repositório de Vetores Inteiros
 
+[Regras de construção do repositório](wiki/formato-repositorio.md)
 
 ## Funções Simples <!-- @simple -->
 - [ ] `@inside         gain=2 hard=1 size=1 type=make eval=test` [inside](labs/inside/README.md)
