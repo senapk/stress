@@ -1,0 +1,11 @@
+[[tests]]
+input = '[5,3,1,-50,-1,-99]'
+output = 'draw'
+
+[[tests]]
+input = '[5,-3,1,-50,-1,-99]'
+output = 'women'
+
+[[tests]]
+input = '[5,3,1,-50,-1,99]'
+output = 'men'

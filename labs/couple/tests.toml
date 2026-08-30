@@ -1,0 +1,31 @@
+[[tests]]
+input = '[5]'
+output = '0'
+
+[[tests]]
+input = '[5,3]'
+output = '0'
+
+[[tests]]
+input = '[5,-5]'
+output = '1'
+
+[[tests]]
+input = '[-5,-5]'
+output = '0'
+
+[[tests]]
+input = '[-5,5]'
+output = '1'
+
+[[tests]]
+input = '[-5,5,-5,-5]'
+output = '1'
+
+[[tests]]
+input = '[2,-2,4,2,-4,-4]'
+output = '2'
+
+[[tests]]
+input = '[2,-2,4,2,-4,-4,4]'
+output = '3'

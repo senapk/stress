@@ -1,0 +1,11 @@
+[[tests]]
+input = '[1,-1]'
+output = '2'
+
+[[tests]]
+input = '[5,3,-1]'
+output = '9'
+
+[[tests]]
+input = '[-1,-50]'
+output = '51'

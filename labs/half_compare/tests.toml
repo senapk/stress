@@ -1,0 +1,31 @@
+[[tests]]
+input = '[5,-5]'
+output = 'draw'
+
+[[tests]]
+input = '[5,-4]'
+output = 'first'
+
+[[tests]]
+input = '[5,-6]'
+output = 'second'
+
+[[tests]]
+input = '[5,3]'
+output = 'first'
+
+[[tests]]
+input = '[3,5]'
+output = 'second'
+
+[[tests]]
+input = '[5,3,-1,50,10,-999]'
+output = 'second'
+
+[[tests]]
+input = '[50,-98,2,-50,-1,-99]'
+output = 'draw'
+
+[[tests]]
+input = '[51,99,1,-50,-1,-99]'
+output = 'first'

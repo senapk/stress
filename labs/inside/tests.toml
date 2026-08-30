@@ -1,0 +1,11 @@
+[[tests]]
+input = '[1,2,3,4] 4'
+output = 'true'
+
+[[tests]]
+input = '[1,2,3,5] 7'
+output = 'false'
+
+[[tests]]
+input = '[1,2,3,5] 1'
+output = 'true'

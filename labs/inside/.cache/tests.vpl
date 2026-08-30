@@ -1,0 +1,17 @@
+case=
+input=[1,2,3,4] 4
+output="true
+"
+
+
+case=
+input=[1,2,3,5] 7
+output="false
+"
+
+
+case=
+input=[1,2,3,5] 1
+output="true
+"
+

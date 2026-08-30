@@ -1,0 +1,47 @@
+case=
+input=[1,2,4,3] [8]
+output="-1
+"
+
+
+case=
+input=[1,2,4,3] [1,2]
+output="0
+"
+
+
+case=
+input=[1,2,4,3] [2,4,3]
+output="1
+"
+
+
+case=
+input=[3,5,5,5] [5,5]
+output="1
+"
+
+
+case=
+input=[5,5,2,2,2,4,4] [2,2,4]
+output="3
+"
+
+
+case=
+input=[5,5,2,2,2,4,4] [2,2,4,4,3]
+output="-1
+"
+
+
+case=
+input=[5,5,2,2,2,4,4] [9]
+output="-1
+"
+
+
+case=
+input=[5,5,2,2,2,4,4] [4,4,4]
+output="-1
+"
+

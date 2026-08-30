@@ -1,0 +1,15 @@
+[[tests]]
+input = '[5,3,-1,-50,-1,-99]'
+output = '5'
+
+[[tests]]
+input = '[-1,-50,-1,-99,-444]'
+output = '4'
+
+[[tests]]
+input = '[-2,5,3,-1,50,-1]'
+output = '0'
+
+[[tests]]
+input = '[]'
+output = '-1'
